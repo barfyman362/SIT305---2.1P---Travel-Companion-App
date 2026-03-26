@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#1A1A1D"
+            android:text="@string/title_text"
+            android:textColor="#6F42C1"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/category_label"
+            android:textColor="#6F42C1"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/categorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:layout_marginBottom="16dp"
+            android:background="#F8F9FA"
+            tools:visibility="visible" />
+
+        <TextView
+            android:layout_width="75dp"
+            android:layout_height="wrap_content"
+            android:text="@string/from_label"
+            android:textColor="#6F42C1"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/fromUnitSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="37dp"
+            android:layout_marginBottom="12dp"
+            android:background="#F8F9FA" />
+
+        <TextView
+            android:layout_width="76dp"
+            android:layout_height="wrap_content"
+            android:text="@string/to_label"
+            android:textColor="#6F42C1"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/toUnitSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_marginBottom="16dp"
+            android:background="#F8F9FA" />
+
+        <EditText
+            android:id="@+id/valueInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:autofillHints="none"
+            android:hint="@string/input_hint"
+            android:inputType="numberDecimal|numberSigned"
+            android:textColor="#FF8C00" />
+
+        <Button
+            android:id="@+id/convertButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="@string/convert_button_text" />
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#1A1A1D"
+            android:text="@string/result_placeholder"
+            android:textColor="#BAFF39"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

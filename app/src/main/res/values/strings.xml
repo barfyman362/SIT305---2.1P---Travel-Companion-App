@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Travel Companion App</string>
+    <string name="title_text">Travel Companion App</string>
+    <string name="category_label">Conversion Type</string>
+    <string name="from_label">From</string>
+    <string name="to_label">To</string>
+    <string name="input_hint">Enter value</string>
+    <string name="convert_button_text">Convert</string>
+    <string name="result_placeholder">Result will appear here</string>
+
+    <string-array name="categories_array">
+        <item>Currency</item>
+        <item>Fuel Efficiency</item>
+        <item>Distance</item>
+        <item>Fuel Volume</item>
+        <item>Temperature</item>
+    </string-array>
+
+    <string-array name="currency_array">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>GBP</item>
+    </string-array>
+
+    <string-array name="fuel_efficiency_array">
+        <item>mpg</item>
+        <item>km/L</item>
+    </string-array>
+
+    <string-array name="distance_array">
+        <item>Nautical Mile</item>
+        <item>Kilometre</item>
+    </string-array>
+
+    <string-array name="volume_array">
+        <item>Gallon (US)</item>
+        <item>Litre</item>
+    </string-array>
+
+    <string-array name="temperature_array">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+    </string-array>
+</resources>
